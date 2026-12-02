@@ -1,9 +1,9 @@
 # Bài làm DevOps – ShopLite
 
-Họ tên:
+Họ tên: Hoàng Đình Tùng
 Mã sinh viên:
-Lớp:
-Repository:
+Lớp: HCM-KS24-CNTT1
+Repository: https://github.com/HOANGDINHTUNG/HCM_KS24_CNTT1_DANHGIANANGLUC_GIT_DOCKER_CICD
 
 ## Pha 1 (không dùng AI) – tự đánh dấu phần đã push trước mốc 1
 
@@ -25,4 +25,4 @@ Repository:
 
 | # | Bạn hỏi AI điều gì | AI gợi ý gì | Bạn giữ / sửa / bỏ, vì sao |
 |---|---|---|---|
-| 1 |  |  |  |
+| 1 | Đọc đề và hỗ trợ khởi tạo repository từ bundle đề 03. | Kiểm tra bundle, hai nhánh và repository trên GitHub trước khi push. | Giữ lịch sử gốc của bundle; không ghi đè lịch sử khác đang có trên GitHub. |
