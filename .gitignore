@@ -8,3 +8,8 @@ build/
 .vscode/
 .DS_Store
 *.log
+
+secrets.properties
+.env
+.env.*
+!.env.example
