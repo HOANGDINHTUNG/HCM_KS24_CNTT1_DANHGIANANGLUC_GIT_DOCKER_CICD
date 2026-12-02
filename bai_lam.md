@@ -29,11 +29,11 @@ Repository: https://github.com/HOANGDINHTUNG/HCM_KS24_CNTT1_DANHGIANANGLUC_GIT_D
 
 ### Pipeline phát hành (release.yml): lỗi đã sửa
 
-Sửa runner `ubuntu-lastest` thành `ubuntu-latest`, chạy Gradle trong thư mục `app`, cấp quyền `packages: write` cho job phát hành và chuẩn hóa tên image GHCR thành chữ thường. Workflow chạy test khi push hoặc mở PR vào `main`; tag `deploy-*` phát hành image sau khi test đạt. Kiểm tra cục bộ: Gradle tests đạt và YAML parse thành công.
+Sửa runner `ubuntu-lastest` thành `ubuntu-latest`, chạy Gradle trong thư mục `app`, cấp quyền `packages: write` cho job phát hành và chuẩn hóa tên image GHCR thành chữ thường. Workflow chạy test khi push hoặc mở PR vào `main`; tag `deploy-*` phát hành image sau khi test đạt. GitHub Actions run [46836862998](https://github.com/HOANGDINHTUNG/HCM_KS24_CNTT1_DANHGIANANGLUC_GIT_DOCKER_CICD/actions/runs/46836862998) đã chạy test thành công; job phát hành được bỏ qua vì lần chạy thủ công không dùng tag `deploy-*`.
 
 ### Nhật ký dùng AI
 
 | # | Bạn hỏi AI điều gì | AI gợi ý gì | Bạn giữ / sửa / bỏ, vì sao |
 | --- | --- | --- | --- |
 | 1 | Phân tích và xử lý các sự cố trong `junior/` thuộc mục 4.3. | Sửa đường dẫn build, kết nối network/port và thứ tự khởi động theo healthcheck. | Giữ các sửa đổi sau khi Compose build/run đạt, gateway trả HTTP 200 và dữ liệu còn sau khi restart PostgreSQL. |
-| 2 | Sửa pipeline phát hành `release.yml` thuộc mục 4.3. | Sửa runner, thư mục chạy Gradle, quyền đẩy GHCR và chỉ phát hành từ tag `deploy-*`. | Giữ; kiểm thử Gradle và YAML đạt, sau đó push để GitHub Actions chạy. |
+| 2 | Sửa pipeline phát hành `release.yml` thuộc mục 4.3. | Sửa runner, thư mục chạy Gradle, quyền đẩy GHCR và chỉ phát hành từ tag `deploy-*`. | Giữ; GitHub Actions run 46836862998 chạy job test thành công. |
